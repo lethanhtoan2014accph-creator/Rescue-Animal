@@ -4,6 +4,7 @@
 // X = use Multi-Tool in a fight. D-Pad + A/B for menus.
 #include <nds.h>
 #include <stdio.h>
+#include <time.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -166,7 +167,7 @@ int main(void) {
     const char *msg = "";
     char lastgot[32] = "";
 
-    while (pmMainLoop()) {
+    while (1) {
         swiWaitForVBlank();
         oamUpdate(&oamMain);
         oamUpdate(&oamSub);
